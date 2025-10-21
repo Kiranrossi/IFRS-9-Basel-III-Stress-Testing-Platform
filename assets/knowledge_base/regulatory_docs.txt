@@ -1,0 +1,269 @@
+IFRS 9 & Basel III Regulatory Knowledge Base
+============================================
+
+IFRS 9 FINANCIAL INSTRUMENTS
+-----------------------------
+
+Overview:
+IFRS 9 Financial Instruments is an International Financial Reporting Standard that addresses the accounting for financial instruments. It replaced IAS 39 and introduces a forward-looking 'expected credit loss' (ECL) model.
+
+Three-Stage Impairment Model:
+
+Stage 1 - Performing Assets:
+- Financial instruments that have not had a significant increase in credit risk since initial recognition
+- Entities recognize 12-month expected credit losses
+- Interest revenue calculated on gross carrying amount
+- Typical characteristics: Current on payments, PD < 5%, no adverse changes
+
+Stage 2 - Underperforming Assets:
+- Financial instruments that have experienced a significant increase in credit risk since initial recognition but are not credit-impaired
+- Entities recognize lifetime expected credit losses
+- Interest revenue still calculated on gross carrying amount
+- Typical triggers: 30+ days past due, PD doubled, credit score dropped >50 points
+
+Stage 3 - Credit-Impaired Assets:
+- Financial instruments for which there is objective evidence of impairment
+- Entities recognize lifetime expected credit losses
+- Interest revenue calculated on amortized cost (net of credit allowance)
+- Typical triggers: 90+ days past due, bankruptcy, debt restructuring
+
+Expected Credit Loss Calculation:
+ECL = PD × LGD × EAD
+
+Where:
+- PD (Probability of Default): Likelihood of default over specific time horizon
+- LGD (Loss Given Default): Magnitude of loss if default occurs (1 - Recovery Rate)
+- EAD (Exposure at Default): Expected exposure at time of default
+
+BASEL III CAPITAL FRAMEWORK
+----------------------------
+
+Overview:
+Basel III is a comprehensive set of reform measures developed by the Basel Committee on Banking Supervision to strengthen regulation, supervision and risk management of banks.
+
+Three Pillars:
+
+Pillar 1 - Minimum Capital Requirements:
+- Common Equity Tier 1 (CET1): Minimum 4.5%
+- Tier 1 Capital: Minimum 6.0%
+- Total Capital: Minimum 8.0%
+
+Pillar 2 - Supervisory Review Process:
+- ICAAP (Internal Capital Adequacy Assessment Process)
+- SREP (Supervisory Review and Evaluation Process)
+
+Pillar 3 - Market Discipline:
+- Enhanced disclosure requirements
+- Risk management practices transparency
+
+Capital Components:
+
+Common Equity Tier 1 (CET1):
+- Common shares issued by the bank
+- Stock surplus (share premium) resulting from common shares
+- Retained earnings
+- Accumulated other comprehensive income (AOCI)
+- Other disclosed reserves
+- Common shares issued by consolidated subsidiaries and held by third parties
+
+Regulatory Deductions from CET1:
+- Goodwill
+- Other intangible assets
+- Deferred tax assets
+- Cash flow hedge reserves
+- Shortfall of provisions to expected losses
+- Securitization gain on sale
+- Gains and losses due to changes in own credit risk
+- Defined benefit pension fund assets
+- Investments in own shares
+- Reciprocal cross holdings in CET1
+- Investments in the capital of banking, financial and insurance entities
+
+Additional Tier 1 (AT1):
+- Instruments issued by the bank that meet criteria
+- Stock surplus resulting from AT1 instruments
+- Instruments issued by subsidiaries and held by third parties that meet criteria
+- Regulatory adjustments applied in calculation of AT1 Capital
+
+Tier 2 Capital:
+- Instruments issued by the bank that meet criteria
+- Stock surplus resulting from Tier 2 instruments
+- Instruments issued by subsidiaries and held by third parties that meet criteria
+- Certain loan loss provisions
+- Regulatory adjustments applied in calculation of Tier 2 Capital
+
+Risk Weighted Assets (RWA):
+
+Standardized Approach Risk Weights:
+- Claims on sovereigns: 0% to 150%
+- Claims on public sector entities: 20% to 150%
+- Claims on multilateral development banks: 20% to 100%
+- Claims on banks: 20% to 150%
+- Claims on securities firms: 20% to 150%
+- Claims on corporates: 20% to 150%
+- Regulatory retail portfolios: 75%
+- Claims secured by residential property: 35%
+- Claims secured by commercial real estate: 100%
+- Past due loans: 150%
+- Higher-risk categories: 150%
+- Other assets: 100%
+
+STRESS TESTING
+--------------
+
+Purpose:
+Assess the resilience of financial institutions to adverse economic scenarios and ensure adequate capital levels under stress conditions.
+
+Key Components:
+
+1. Scenario Design:
+- Baseline: Expected economic conditions
+- Adverse: Moderate downturn (e.g., shallow recession)
+- Severely Adverse: Severe downturn (e.g., deep recession, financial crisis)
+
+2. Macroeconomic Variables:
+- GDP growth/contraction
+- Unemployment rate
+- Interest rates
+- Inflation
+- Asset prices (equity, real estate)
+- Exchange rates
+
+3. Risk Parameter Impacts:
+- Probability of Default (PD) increases
+- Loss Given Default (LGD) increases due to lower collateral values
+- Exposure at Default (EAD) may increase from credit line drawdowns
+
+4. Capital Impact:
+- Increased credit losses reduce earnings and capital
+- Higher RWA from deteriorating credit quality
+- Net effect on capital ratios (CET1, Tier 1, Total Capital)
+
+Typical Scenario Parameters:
+
+Baseline Scenario:
+- GDP: +2% to +3%
+- Unemployment: Stable
+- PD Multiplier: 1.0x
+- LGD Multiplier: 1.0x
+
+Adverse Scenario:
+- GDP: -1% to 0%
+- Unemployment: +2% to +3%
+- Stock Market: -20% to -30%
+- House Prices: -10% to -15%
+- PD Multiplier: 1.5x to 2.0x
+- LGD Multiplier: 1.1x to 1.2x
+
+Severely Adverse Scenario:
+- GDP: -4% to -6%
+- Unemployment: +5% to +7%
+- Stock Market: -40% to -50%
+- House Prices: -20% to -30%
+- PD Multiplier: 2.5x to 3.5x
+- LGD Multiplier: 1.3x to 1.5x
+
+ICAAP - INTERNAL CAPITAL ADEQUACY ASSESSMENT PROCESS
+-----------------------------------------------------
+
+Definition:
+ICAAP is a bank's own assessment and management of its capital requirements, risk profile, and capital planning. It is a key component of Basel II Pillar 2.
+
+Key Components:
+
+1. Risk Identification and Measurement:
+- Credit risk
+- Market risk
+- Operational risk
+- Liquidity risk
+- Interest rate risk in the banking book
+- Strategic risk
+- Reputational risk
+- Concentration risk
+
+2. Capital Assessment:
+- Pillar 1: Regulatory minimum capital requirements
+- Pillar 2: Additional capital for risks not fully captured in Pillar 1
+- Management buffer: Additional capital held as prudent practice
+
+3. Capital Planning:
+- 3-5 year capital projections
+- Business growth assumptions
+- Dividend and distribution policies
+- Capital raising plans
+- Stress testing results
+
+4. Governance and Oversight:
+- Board of Directors approval
+- Senior management responsibility
+- Independent risk management function
+- Internal audit review
+
+REGULATORY REPORTING
+--------------------
+
+Key Reports:
+
+1. Regulatory Capital Reports:
+- CET1, Tier 1, Total Capital ratios
+- RWA by risk category
+- Capital composition disclosures
+
+2. IFRS 9 ECL Reports:
+- ECL provisions by stage
+- Stage transitions
+- Credit risk parameter assumptions
+- Macroeconomic scenarios used
+
+3. Stress Test Results:
+- Scenario descriptions
+- Pro forma capital ratios under stress
+- Key assumptions and sensitivities
+- Management actions
+
+4. Liquidity Reports:
+- Liquidity Coverage Ratio (LCR)
+- Net Stable Funding Ratio (NSFR)
+- Liquid asset buffer composition
+
+5. Large Exposure Reports:
+- Single name concentrations
+- Sectoral concentrations
+- Geographic concentrations
+
+BEST PRACTICES
+--------------
+
+Model Risk Management:
+- Independent model validation
+- Backtesting of PD/LGD models
+- Sensitivity analysis
+- Documentation of methodologies
+
+Data Quality:
+- Complete and accurate data
+- Consistent definitions
+- Appropriate data retention
+- Data lineage and governance
+
+Governance:
+- Clear roles and responsibilities
+- Board and senior management oversight
+- Risk appetite framework
+- Three lines of defense model
+
+GLOSSARY
+--------
+
+CET1: Common Equity Tier 1 capital
+ECL: Expected Credit Loss
+EAD: Exposure at Default
+IFRS: International Financial Reporting Standards
+LGD: Loss Given Default
+PD: Probability of Default
+RWA: Risk Weighted Assets
+SICR: Significant Increase in Credit Risk
+ICAAP: Internal Capital Adequacy Assessment Process
+SREP: Supervisory Review and Evaluation Process
+LCR: Liquidity Coverage Ratio
+NSFR: Net Stable Funding Ratio
