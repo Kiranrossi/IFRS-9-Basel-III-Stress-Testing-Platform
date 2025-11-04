@@ -18,3 +18,6 @@ reportlab
 groq
 python-dotenv
 duckduckgo-search
+
+# Missing dependency for Plotly trendline
+statsmodels
