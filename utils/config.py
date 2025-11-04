@@ -1,55 +1,15 @@
 """
 Configuration Settings
 ======================
-Central configuration for the application with secure API key handling
+Central configuration for the application
 """
-
-import os
-import streamlit as st
-from dotenv import load_dotenv
-
-load_dotenv()
-
-# Secure API Key Configuration
-def get_api_keys():
-    """
-    Safely get API keys from Streamlit secrets or environment variables
-    Returns None for keys that aren't configured
-    """
-    try:
-        # For Streamlit Cloud
-        if hasattr(st, 'secrets'):
-            groq_key = st.secrets.get("GROQ_API_KEY")
-            openai_key = st.secrets.get("OPENAI_API_KEY")
-        else:
-            # For local development
-            groq_key = os.getenv("GROQ_API_KEY")
-            openai_key = os.getenv("OPENAI_API_KEY")
-        
-        return {
-            'GROQ_API_KEY': groq_key,
-            'OPENAI_API_KEY': openai_key
-        }
-    except Exception:
-        # Fallback if secrets aren't available
-        return {
-            'GROQ_API_KEY': os.getenv("GROQ_API_KEY"),
-            'OPENAI_API_KEY': os.getenv("OPENAI_API_KEY")
-        }
-
-# Get API keys
-API_KEYS = get_api_keys()
-
-# Check if AI features are available
-AI_AVAILABLE = bool(API_KEYS['GROQ_API_KEY'] or API_KEYS['OPENAI_API_KEY'])
 
 # Application Settings
 APP_CONFIG = {
     'app_name': 'IFRS 9 & Basel III Stress Testing Platform',
     'version': '1.0.0',
     'author': 'MSc Data Science Candidate',
-    'organization': 'Auronova Consulting Demo',
-    'ai_enabled': AI_AVAILABLE
+    'organization': 'Auronova Consulting Demo'
 }
 
 # Stress Test Scenarios
@@ -155,58 +115,3 @@ COLOR_SCHEMES = {
     'warning': '#f59e0b',
     'danger': '#ef4444'
 }
-
-# Deployment Configuration
-DEPLOYMENT_CONFIG = {
-    'environment': 'production' if hasattr(st, 'secrets') else 'development',
-    'ai_features_enabled': AI_AVAILABLE,
-    'debug_mode': False
-}
-
-def get_api_key(service='groq'):
-    """
-    Helper function to get specific API key
-    
-    Args:
-        service: 'groq' or 'openai'
-    
-    Returns:
-        API key or None if not configured
-    """
-    if service.lower() == 'groq':
-        return API_KEYS['GROQ_API_KEY']
-    elif service.lower() == 'openai':
-        return API_KEYS['OPENAI_API_KEY']
-    else:
-        return None
-
-def is_ai_available():
-    """
-    Check if AI features are available
-    
-    Returns:
-        Boolean indicating if AI can be used
-    """
-    return AI_AVAILABLE
-
-def get_config_status():
-    """
-    Get configuration status for debugging
-    
-    Returns:
-        Dict with configuration status
-    """
-    return {
-        'ai_available': AI_AVAILABLE,
-        'groq_configured': bool(API_KEYS['GROQ_API_KEY']),
-        'openai_configured': bool(API_KEYS['OPENAI_API_KEY']),
-        'environment': DEPLOYMENT_CONFIG['environment'],
-        'app_name': APP_CONFIG['app_name']
-    }
-
-# Print config status on import (for debugging)
-if __name__ == "__main__":
-    status = get_config_status()
-    print("🔧 Configuration Status:")
-    for key, value in status.items():
-        print(f"   {key}: {value}")

@@ -8,6 +8,10 @@ import os
 from groq import Groq
 from duckduckgo_search import DDGS
 import streamlit as st
+from dotenv import load_dotenv  # ADD THIS LINE
+
+# Load environment variables from .env file
+load_dotenv()  # ADD THIS LINE
 
 class FixedRegulatoryAIAssistant:
     """
@@ -15,6 +19,7 @@ class FixedRegulatoryAIAssistant:
     """
     
     def __init__(self, api_key=None):
+        # FIXED: Proper environment variable handling
         self.api_key = api_key or os.getenv("GROQ_API_KEY")
         self.client = None
         self.knowledge_base = self._load_knowledge_base()
@@ -22,9 +27,13 @@ class FixedRegulatoryAIAssistant:
         if self.api_key:
             try:
                 self.client = Groq(api_key=self.api_key)
+                print("✅ Groq API initialized successfully!")
             except Exception as e:
-                print(f"Groq API initialization failed: {e}")
+                print(f"❌ Groq API initialization failed: {e}")
                 self.client = None
+        else:
+            print("⚠️ No Groq API key found!")
+            print("Please set GROQ_API_KEY in .env file or environment variable")
     
     def _load_knowledge_base(self):
         """Load regulatory knowledge base for context"""
@@ -289,7 +298,7 @@ I don't have access to real-time news without the Groq API configured. However, 
 - Rising interest rates impacting loan portfolios
 - Regulatory focus on operational resilience
 
-For real-time updates, please configure the Groq API key in the code.
+For real-time updates, please configure the Groq API key in the .env file.
             """
         
         else:
@@ -303,7 +312,7 @@ I can help you with questions about **IFRS 9**, **Basel III**, and **stress test
 - "What's the latest news in banking?" (requires API)
 
 **Note:** To enable internet search and advanced AI features, 
-make sure the Groq API key is configured.
+make sure the GROQ_API_KEY is set in your .env file.
             """
     
     def generate_icaap_summary(self, portfolio_data, ifrs9_results, basel_results):

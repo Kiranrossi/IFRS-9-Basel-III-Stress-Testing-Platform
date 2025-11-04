@@ -80,7 +80,7 @@ def main():
     # Header
     col1, col2 = st.columns([3, 1])
     with col1:
-        st.title("🏦 IFRS 9 & Basel III Stress Testing Platform")
+        st.title("IFRS 9 & Basel III Stress Testing Platform")
         st.markdown("**Enterprise Risk Management & Regulatory Compliance System**")
     with col2:
         st.markdown(f"**Date:** {datetime.now().strftime('%Y-%m-%d')}")

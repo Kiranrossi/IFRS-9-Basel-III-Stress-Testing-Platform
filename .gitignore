@@ -1,4 +1,28 @@
-# Python
+# ------------------------------------------
+# 1. Project-Specific & Security (Critical)
+# ------------------------------------------
+
+# Local secrets file (MUST NOT be committed)
+.env
+.env.local
+
+# Generated Report Outputs (Ignore large files)
+*.pdf
+*.docx
+
+# ------------------------------------------
+# 2. Virtual Environment & Python Files
+# ------------------------------------------
+
+# Virtual Environment (CRUCIAL for Streamlit Cloud deployment)
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -7,7 +31,6 @@ __pycache__/
 build/
 develop-eggs/
 dist/
-downloads/
 eggs/
 .eggs/
 lib/
@@ -23,54 +46,55 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# Virtual Environment
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
+# ------------------------------------------
+# 3. Data, Models, & Outputs
+# ------------------------------------------
 
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
+# Generated or Uploaded Data
+data/
+*.csv
+*.xlsx
 
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# Environment variables
-.env
-.env.local
-
-# Streamlit
-.streamlit/
-
-# Data files (except sample)
-data/*.csv
-!data/sample_portfolio.csv
-*.db
-*.sqlite
-
-# Model files
+# Model Files (Trained models, even if small)
 models/*.pkl
 models/*.joblib
 *.h5
 *.keras
 
-# Logs
+# Databases/Logs
+*.db
+*.sqlite
 *.log
 logs/
 
-# Testing
+# ------------------------------------------
+# 4. IDEs, Editors, and System Files
+# ------------------------------------------
+
+# VS Code
+.vscode/
+
+# JetBrains/PyCharm
+.idea/
+
+# Editor Swap/Backup Files
+*.swp
+*.swo
+*~
+
+# macOS / Windows System Files
+.DS_Store
+Thumbs.db
+
+# Jupyter/Testing
+.ipynb_checkpoints
 .pytest_cache/
 .coverage
 htmlcov/
 
-# Documentation
-docs/_build/
+# ------------------------------------------
+# 5. Streamlit
+# ------------------------------------------
 
-# OS
-Thumbs.db
+# Streamlit config folder (unless you specifically need to push .streamlit/config.toml)
+.streamlit/
