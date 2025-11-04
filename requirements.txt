@@ -1,11 +1,20 @@
+# Core Streamlit & Data Stack
 streamlit
 pandas
 numpy
-scikit-learn
-xgboost
-plotly
-matplotlib
-seaborn
-python-dateutil
-scipy
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+python-dateutil>=2.8.2
+scipy>=1.11.0
+
+# Report Generation
 python-docx
+reportlab
+
+# AI Assistant & Secrets (CRITICAL for Deployment)
+groq
+python-dotenv
+duckduckgo-search
